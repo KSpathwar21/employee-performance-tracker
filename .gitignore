@@ -1,0 +1,16 @@
+# Maven build
+target/
+*.log
+
+# IntelliJ files
+.idea/
+*.iml
+
+# OS files
+.DS_Store
+
+# Environment / secrets
+application.yml
+
+# Optional
+*.class
